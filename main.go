@@ -5,10 +5,13 @@ import (
 	"fmt"
 	"os"
 	"strings"
+
+	"github.com/ArtemLopatkin/assignment1/library"
 )
 
 func main() {
 	input := bufio.NewScanner(os.Stdin)
+	lib := library.NewLibrary()
 
 	for {
 		fmt.Println("=== Assignment 1 ===")
@@ -25,7 +28,7 @@ func main() {
 
 		switch strings.TrimSpace(input.Text()) {
 		case "1":
-			fmt.Println("Library is not implemented yet.")
+			lib.RunMenu(input)
 		case "2":
 			fmt.Println("Shapes is not implemented yet.")
 		case "3":
