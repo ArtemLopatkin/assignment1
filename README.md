@@ -3,7 +3,7 @@
 Run `go run .` from the directory containing go.mod with Go 1.22 or later.
 Enter a number and press Enter. Choose 0 to exit.
 
-Choose 1 for Library. Options 2–4 are still placeholders.
+Choose 1 for Library or 2 for Shapes. Options 3 and 4 are still placeholders.
 
 ## Library
 
@@ -35,4 +35,16 @@ No available books.
 ID: B1
 Book returned.
 > 0
+```
+
+## Shapes
+
+Choose 2 to print the area and perimeter of each shape and return to the main menu.
+
+```text
+> 2
+Rectangle  area: 12.00   perimeter: 14.00
+Circle     area: 3.14   perimeter: 6.28
+Square     area: 4.00   perimeter: 8.00
+Triangle   area: 6.00   perimeter: 12.00
 ```
